@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        #gp{
+            border: 2px solid;
+            height: 400px;
+            width: 400px;
+            margin: auto;
+        }
+        #parent{
+            border: 2px solid;
+            height: 300px;
+            width: 300px;
+            margin: auto;
+
+        }
+        #child{
+            border: 2px solid;
+            height: 200px;
+            width: 200px;
+            margin: auto;
+
+        }
+        #old{
+            border: 2px solid;
+            height: 500px;
+            width: 500px;
+            margin: auto;
+        }
+        #men{
+            border: 2px solid;
+            height: 400px;
+            width: 400px;
+            display: flex;
+            justify-content: space-around;
+            
+            margin: auto;
+        }
+        #sibling1{
+            border: 2px solid;
+            height: 200px;
+            width: 200px;
+            margin: auto;
+
+        }
+        #sibling2{
+            border: 2px solid;
+            height: 200px;
+            width: 200px;
+            margin: auto;
+        }
+        #chotu{
+            border: 2px solid;
+            height: 100px;
+            width: 100px;
+            margin: auto;
+        }
+    </style>
+    <div id="gp">gp
+    <div id="parent">parent
+        <div id="child">child</div>
+    </div>
+    
+    </div>
+<br>
+
+<div id="old">  old
+    <div id="men">men
+        <h1 id="sibling1">child1
+            <div id="chotu">chotu</div>
+        </h1>
+        <h2 id="sibling2">child2</h2>
+    </div>
+
+</div>
+
+
+
+    <script src="./event.propagation.js"></script>
+</body>
+</html>

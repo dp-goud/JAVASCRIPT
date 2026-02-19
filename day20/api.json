@@ -1,0 +1,31 @@
+[{
+    "name" : "vinay",
+    "id"   :  1 ,
+    "designation" : "developer",
+    "image" : " https://cdn.pixabay.com/photo/2024/01/15/04/30/woman-8509281_640.jpg " 
+
+},
+{
+    "name" : "vinod",
+    "id"   :  2 ,
+    "designation" : " java developer",
+    "image" : " https://cdn.pixabay.com/photo/2024/01/15/04/30/woman-8509281_640.jpg " 
+
+} ,
+{
+    "name" : "vikas",
+    "id"   :  3 ,
+    "designation" : " python developer",
+    "image" : " https://cdn.pixabay.com/photo/2024/01/15/04/30/woman-8509281_640.jpg " 
+
+},
+{
+    "name" : "vijay",
+    "id"   :  4 ,
+    "designation" : "web developer",
+    "image" : " https://cdn.pixabay.com/photo/2024/01/15/04/30/woman-8509281_640.jpg " 
+
+}
+
+
+]

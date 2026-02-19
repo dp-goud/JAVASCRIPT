@@ -1,0 +1,48 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+nav{
+    border: 2px solid;
+  height: 100px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #000;
+}
+nav span svg{
+    height: 20px;
+    /* fill: #fff; */
+    color: #fff;
+}
+nav ol{
+    /* border: 2px solid; */
+    list-style: none;
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 400px;
+    font-size: 20px;
+    color: #fff;
+}
+section{
+    /* border: 2px solid; */
+    height: 600px;
+    width: 100%;
+    background-image: url(https://cdn.pixabay.com/photo/2023/02/06/10/02/man-7771583_640.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+aside{
+    border: 5px solid;
+    height: 300px;
+    width: 300px;
+    position: absolute;
+    top: 200px;
+    left: 800px;
+    padding: 130px;
+   color: #000;
+   background-color: aliceblue;
+}
